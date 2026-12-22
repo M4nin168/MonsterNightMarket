@@ -28,5 +28,5 @@
 - renamed tofu-golem
 
 ### Fixed
--none needed
+- fixed: added tool and version to export-profile.md
 
