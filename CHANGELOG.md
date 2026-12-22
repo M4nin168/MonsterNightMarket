@@ -15,7 +15,6 @@
 - added tofu-golem
 
 ### Change
-
 - renamed boba-slime
 - renamed boba-slime
 - renamed bubble-pop sfx
@@ -29,6 +28,5 @@
 - renamed tofu-golem
 
 ### Fixed
+-none needed
 
-- made all sprites files: PNG-24,512 px, sRGB,Lossless
-- made all audio files: OGG,44.1 kHz,Peaks below -1 dBFS (target -14 LUFS),Q6
