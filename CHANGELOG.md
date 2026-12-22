@@ -29,3 +29,6 @@
 - renamed tofu-golem
 
 ### Fixed
+
+- made all sprites files: PNG-24,512 px, sRGB,Lossless
+- made all audio files: OGG,44.1 kHz,Peaks below -1 dBFS (target -14 LUFS),Q6
